@@ -41,7 +41,7 @@ SyncMinder utilizes a **Freemium Product-Led Growth (PLG)** model powered by **R
 ### Pricing Structure
 The pricing is designed to anchor the user towards a high-value annual commitment using a "decoy" short-term price.
 
-![alt](url)
+![alt](https://raw.githubusercontent.com/ofcbujin/syncreminder-shinkai/branch/paywallSyncMinder.jpg)
 
 * **Annual Plan (Hero Offer):** **$29.99/year** (approx. $2.49/month).
     * *Psychology:* Presented with an "81% OFF" badge to drive immediate commitment. This provides upfront cash flow and higher LTV (Lifetime Value).
