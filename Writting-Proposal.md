@@ -45,7 +45,7 @@ The pricing is designed to anchor the user towards a high-value annual commitmen
 
 * **Annual Plan (Hero Offer):** **$29.99/year** (approx. $2.49/month).
     * *Psychology:* Presented with an "81% OFF" badge to drive immediate commitment. This provides upfront cash flow and higher LTV (Lifetime Value).
-* **Weekly/Monthly Plan:** **$12.99/month** (or equivalent short-term pricing).
+* **Weekly Plan:** **$2.99/week** .
     * *Psychology:* A higher short-term price point that makes the Annual Plan look like a "no-brainer" bargain.
 
 ## 5. Why RevenueCat? (Shipyard Context)
